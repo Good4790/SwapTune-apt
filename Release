@@ -7,6 +7,8 @@ Architectures: iphoneos-arm64e
 Components: main
 Description: SwapTune 0.6.8 arm64e（band 210 / 图标+标识 / 配置合一）
 MD5Sum:
- de90889511d01082d6feefb20c2e670c 623 Packages
+ 16570ac56bf08a8f4e77a5733daa351d 623 Packages
+ 46aef0b5aea5521565ca4279b31de3ef 542 Packages.gz
 SHA256:
- 63acaa9ac5e8021a7b7df104dd43d87799b538ef50f9f1566b4042dcbba20dac 623 Packages
+ b171f5840dd32c2695636ea9e1565ca64d7a13cd1133e8829cc53294f8ef2ccc 623 Packages
+ b1a44b23089ab0a611b5245bbdde4cdc7cb4d5fd9d0ec1b884349db50d3436ea 542 Packages.gz
