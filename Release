@@ -5,10 +5,10 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64e
 Components: main
-Description: SwapTune 0.6.8 arm64e（band 210 / 列表+图标补全 / 配置合一）
+Description: SwapTune 0.6.8 arm64e（band 210 / 越狱+沙盒+系统app全量 / 原生占位图标 / 配置合一）
 MD5Sum:
- 5b005f5fb281ef9bc1f66429c6f31ff2 623 Packages
- 898b5e180869cfff7da39459e8a3ba91 542 Packages.gz
+ b20807d3ce54fdf239bcd12d70e83470 623 Packages
+ 29f17ef3227e7d27e8134d2149bd8032 540 Packages.gz
 SHA256:
- 1b2725d9f00aafff034d6ca5050ffcc4649cfd533ea53468ed5901f54bcd39f6 623 Packages
- 5113c7a64a8e7dca04e9fa5a1971226d3ce91d5cae6b49428edf896c8b81f8ed 542 Packages.gz
+ 946721806fee04782749ca2060fcc27a45f3ad8bbf5d6678da7a4cd36c40660a 623 Packages
+ 5c5a6d61535530e7b29873a95f9d2ae32d43302fff8a16acbffb6726099dfe5e 540 Packages.gz
