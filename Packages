@@ -9,6 +9,6 @@ Section: Utilities
 Depends: firmware (>= 15.0), preferenceloader
 Installed-Size: 340
 Filename: debs/dev.pear.swaptune_0.6.8_st210_icons_merged_iphoneos-arm64e.deb
-Size: 86108
-SHA256: 904cc0e4ad4c1790a86090d1136b567428cde58ed0ee2cfc11df4333a2d1113f
-MD5sum: e4b425097b215715412fdc33cbdff474
+Size: 86832
+SHA256: 8ac72ce3111f4f8185af801989640ad46c9a5697241b074fa23e99f8e1f2f86f
+MD5sum: d838ae150e7b55fb18388c01b2aa79bb
