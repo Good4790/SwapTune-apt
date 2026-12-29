@@ -7,9 +7,8 @@ Author: Wei
 Maintainer: Wei
 Section: Utilities
 Depends: firmware (>= 15.0), preferenceloader
-Installed-Size: 340
+Installed-Size: 240
 Filename: debs/dev.pear.swaptune_0.6.8_st210_icons_merged_iphoneos-arm64e.deb
-Size: 86526
-SHA256: fe53f622975e2ae1ec1fbd872de3b73581f845c0af797ca171dd71948415d0a0
-MD5sum: 33802cdd0de27e600d9bb96e5864e6a5
-
+Size: 86544
+SHA256: 93b9315505a886e8e34cac1dd3d2ecf2a17bec0720a8cda31ed9e170f4ab4e87
+MD5sum: 6e903ee6aaa1f7151d905abdd425afac
