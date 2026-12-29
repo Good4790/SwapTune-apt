@@ -3,12 +3,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Description: 读写 iOS 的 memorystatus 与 swap 内核参数：能写的走 sysctl，写不动的直接改内核变量；越狱重启后由守护进程自动重新套用，并可给指定 App 提高内存优先级。
 Name: SwapTune
-Author: 消散的烟
-Maintainer: 消散的烟
+Author: 飘散的烟
+Maintainer: 飘散的烟
 Section: Utilities
 Depends: firmware (>= 15.0), preferenceloader
 Installed-Size: 344
+
 Filename: debs/SwapTune_1.0.0_arm64e.deb
 Size: 88786
-SHA256: 13c1cce746d045abbd60a9789ccc04cd831acddc0caaabdc677719039126ab59
-MD5sum: 23b7f2e3597e7b873939ea59efddb682
+SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
+MD5sum: 4163d13e29a9878a1278b82ae692fb1b
