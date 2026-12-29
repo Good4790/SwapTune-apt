@@ -1,0 +1,12 @@
+Origin: SwapTune
+Label: SwapTune APT
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: SwapTune 0.6.8 arm64e（band 210 / 图标+标识 / 配置合一）
+MD5Sum:
+ c3b292ecd27255b8d8f60a76e42db0dc 624 Packages
+SHA256:
+ 2e6e3d03019e9871ef889d502ba919d839a9ff4b696d73ed67ac9ecd0fcaea97 624 Packages

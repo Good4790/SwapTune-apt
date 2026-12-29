@@ -1,0 +1,15 @@
+Package: dev.pear.swaptune
+Version: 0.6.8
+Architecture: iphoneos-arm64e
+Description: 读写 iOS 的 memorystatus 与 swap 内核参数：能写的走 sysctl，写不动的直接改内核变量；越狱重启后由守护进程自动重新套用，并可给指定 App 提高内存优先级。
+Name: SwapTune
+Author: Wei
+Maintainer: Wei
+Section: Utilities
+Depends: firmware (>= 15.0), preferenceloader
+Installed-Size: 340
+Filename: debs/dev.pear.swaptune_0.6.8_st210_icons_merged_iphoneos-arm64e.deb
+Size: 86526
+SHA256: fe53f622975e2ae1ec1fbd872de3b73581f845c0af797ca171dd71948415d0a0
+MD5sum: 33802cdd0de27e600d9bb96e5864e6a5
+
