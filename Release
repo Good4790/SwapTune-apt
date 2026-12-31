@@ -1,14 +1,15 @@
 Origin: SwapTune
-Label: SwapTune APT
+Label: 飘散的烟 APT
 Suite: stable
-Version: 1.0
+Version: 1.1
 Codename: ios
-Architectures: iphoneos-arm64e
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: SwapTune 1.0.0 arm64e（band 210 / 三类 App 全量 / 原生占位图标 / 配置合一）
+Description: 飘散的烟 插件源（SwapTune / ActionBar Reborn / NewTerm3 / DYYY）
+Date: Thu, 31 Dec 2026 18:55:07 +0000
 MD5Sum:
- dbf016a2ea873badbdd7c8c4633e3e26 605 Packages
- 3e9d7a40f95f6c2029693a819eff7a2a 536 Packages.gz
+ ff687e963c82fd6c0a4b6ccb093934c4 2879 Packages
+ f8c12c691d551066d9beff36b822d615 1710 Packages.gz
 SHA256:
- edd7f46239156b7d1c444f91aa28c75a4ea62ed5d3e50d05184e41c4a9223c11 605 Packages
- effc88a56654507066a151cc5511e17f21c587b4c08415500098b259388a9b14 536 Packages.gz
+ bd3803ab52bf7e7cad10db687117166148bce7c992136c3bb4e21aa6ec26ebed 2879 Packages
+ 39aabbf8abf8122b05bc0aea584e446e00e7ffa3441ad77fac7bfa4e710d8c1b 1710 Packages.gz
