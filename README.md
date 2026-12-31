@@ -100,23 +100,26 @@ bash macbuild/build.sh
 
 ## 插件源托管（gh-pages 分支）
 
-所有已完成插件的成品 deb 统一挂在仓库的 `gh-pages` 分支，GitHub Pages 直接提供服务：
+成品 deb 已迁移到用户站点仓库 `Good4790/Good4790.github.io`，源名称为**飘散的烟**：
 
 ```
-deb https://good4790.github.io/SwapTune-apt/ ./
+deb https://good4790.github.io/ ./
 ```
+
+本仓库的 `gh-pages` 分支已清空（旧的 `…/SwapTune-apt/` 地址现在返回 404），只保留源码与本说明。
 
 | 包 | 版本 | 架构 | 说明 |
 | --- | --- | --- | --- |
 | `dev.pear.swaptune` | 1.0.0 | arm64e | 读写 memorystatus / swap 内核参数 |
+| `org.coolstar.sileo` | 2.5.1-20 | arm64e | Sileo RootHide 构建（汉化 / 日志过滤 / dpkg 修复） |
 | `netskao.actionbarreborns` | 1.1-2+fix1 | arm64e | 键盘 dock 三按钮 + 修复"弹出键盘按钮随机不出现" |
 | `ws.hbang.newterm33` | 3.0.7 | arm64e | NewTerm3 汉化版，修输出面板遮挡/截断 |
 | `com.huami.dyyy` | 4.0.0 | arm64 | 抖音增强（41.7.0 适配） |
 
-维护方式：把新的 deb 放进 `gh-pages` 分支的 `debs/`，然后重生成索引：
+维护方式：把新的 deb 放进 `Good4790.github.io` 仓库的 `debs/`，然后重生成索引：
 
 ```sh
-python3 scripts/regen_apt.py     # 在 gh-pages 根目录执行
+python3 scripts/regen_apt.py     # 在该仓库根目录执行
 ```
 
 脚本会重新生成 `Packages`、`Packages.gz`、`Release`（含 MD5/SHA256 与 Size），改完直接 push 即生效。
